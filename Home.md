@@ -18,7 +18,7 @@ write your text here
 
 | Jan | Feb |
 
-![image](https://github.com/BarBbot/Tulip/blob/main/joga.jpg)
+![image](https://github.com/BarBbot/Tulip/blob/main/mouse.jpg)
 
 ## Heading 2
 
