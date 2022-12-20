@@ -1,3 +1,7 @@
+# Table of Contents
+1. [My Topic Title](#Heading-1)
+2. [My topic subtitle](#my-topic-subtitle)
+
 # Heading 1
 
 write your text here
@@ -14,7 +18,7 @@ write your text here
 
 | Jan | Feb |
 
-
+![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
 
 ## Heading 2
 
