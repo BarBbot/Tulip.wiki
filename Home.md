@@ -2,31 +2,41 @@
 1. [My Topic Title](#Heading-1)
 2. [My topic subtitle](#my-topic-subtitle)
 
-# Heading 1
+# Handling of fields in VMK App
 
-write your text here
+Forms can be found within each of the records and registries of VMK App.
 
-| col1 | col2| col3 |
---- | --- | ---
+The chapter below facilitates the process of completing them through the short introduction of the fields.
 
-| **Information type** | **Description** |
- --- | ---
-| Concept | Use it to provide conceptual information, answering the question "What is this?" |
-| Task | Use it to provide instructional information, answering the question "How to do this?" |
-| Reference | Use it to provide additional information, such as a table with reference values, or additional information |
+Requirements
+The forms can be chosen from the List view (see link: Searching and filtering in the List view) or a new form can be added with the „+” button (see link: The use of buttons)
+
+Types of fields:
+The types of fields according to their functions:
+-	Compulsory field: its label is enhanced with blue colour, the Save button stays inactive until all fields are completed
+-	Optional field: the form can be saved without filling the field
+-	Read-only field: its label is enhanced with grey colour, can not be edited 
 
 
-| Jan | Feb |
+
+
+| **Task** | **Steps** | **Other information** |
+| --- | --- | --- |
+| Filling up the text field |1. Click on the text field. 2. Add the text required. 3. Click on TAB to register the change | Changes will be saved by clicking on the Save button.
+
+
+
+
 
 ![image](https://github.com/BarBbot/Tulip/blob/main/mouse.jpg)
 
-## Heading 2
+## Tasks related to text fields
 
-[jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
 
-### Heading 3
 
-Welcome to the Tulip wiki!
+### Contact info
+
+[barbara.bori@bots2work.com](mailto:barbara.bori@bots2work.com)
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=ph4rpxsu6SU">
