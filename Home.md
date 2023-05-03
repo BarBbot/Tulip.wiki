@@ -1,14 +1,17 @@
 # Table of Contents
-1. [Handling of fields in VMK App](#)
-2. [Text fields](##)
+1. [Handling of fields in VMK App](#)  
+1.2. [Text fields](##)
 
 # Handling of fields in VMK App
 
-Introduction
+**Introduction**
+
+
 Forms can be found within each of the records and registries of VMK App.
 The chapter below facilitates the process of completing them through the short introduction of the fields.
 
-Requirements
+**Requirements**  
+
 The forms can be chosen from the List view (see link: Searching and filtering in the List view) or a new form can be added with the „+” button (see link: The use of buttons)
 
 Types of fields:
