@@ -29,7 +29,8 @@ There are two different kinds of text fields
 * Simple text fields
 * Drop-down list
 
-_ _ _*Tasks related to text fields*
+_ _ _
+*Tasks related to text fields*
 
 
 | **Task** | **Steps** | **Other information** |
