@@ -4,8 +4,8 @@
 
 # Handling of fields in VMK App
 
+Introduction
 Forms can be found within each of the records and registries of VMK App.
-
 The chapter below facilitates the process of completing them through the short introduction of the fields.
 
 Requirements
@@ -18,7 +18,7 @@ The types of fields according to their functions:
 -	Read-only field: its label is enhanced with grey colour, can not be edited 
 
 
-
+## Tasks related to text fields
 
 | **Task** | **Steps** | **Other information** |
 | --- | --- | --- |
@@ -30,7 +30,7 @@ The types of fields according to their functions:
 
 ![image](https://github.com/BarBbot/Tulip/blob/873ef4cabab44464d17eaae67a23211d4a3a2ec6/Form%20fields.png)
 
-## Tasks related to text fields
+
 
 
 
@@ -38,8 +38,4 @@ The types of fields according to their functions:
 
 [barbara.bori@bots2work.com](mailto:barbara.bori@bots2work.com)
 
-<div align="left">
-      <a href="https://support.microsoft.com/en-us/office/video-use-autofill-and-flash-fill-2e79a709-c814-4b27-8bc2-c4dc84d49464">
-         <img src="https://img.youtube.com/vi/ph4rpxsu6SU/0.jpg" style="width:100%;">
-      </a>
-</div>
+[![Watch the video](https://img.youtube.com/vi/88HZ3wvAoYA/maxresdefault.jpg)](https://youtu.be/88HZ3wvAoYA)
