@@ -17,6 +17,7 @@ The types of fields according to their functions:
 * Optional field: the form can be saved without filling the field
 * Read-only field: its label is enhanced with grey colour, can not be edited 
 
+<p> </p>
 
 ## Text fields
 
@@ -24,14 +25,15 @@ This chapter gives you a short summary of what you need to know about text field
 
 In text fields you can write any characters (numeric, alphabetic or special characters).
 
+<p> </p>
 
 There are two different kinds of text fields
 * Simple text fields
-* Drop-down list
+* Drop-down list  
 
-_ _ _
+<p> </p>
+
 *Tasks related to text fields*
-
 
 | **Task** | **Steps** | **Other information** |
 | --- | --- | --- |
